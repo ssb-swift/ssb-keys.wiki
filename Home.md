@@ -1,1 +1,13 @@
-Welcome to the ssb-keys wiki!
+# Types
+
+  - [Keys](./Keys)
+
+# Global Functions
+
+  - [loadOrCreate(secretPath:)](./loadOrCreate\(secretPath:\)):
+    Loads the user's SSB credentials as `<Keys>`, contained in a given file path. If the file does not exist, it will
+    create a new set of SSB credentials `<Keys>` and will store them in a file located in the given path.
+  - [getTag(from:)](./getTag\(from:\)):
+    Tag from a given value that corresponds to the type of encryption used to create those Keys.
+  - [hash(data:encoding:)](./hash\(data:encoding:\)):
+    Base-64 encoded string using a SHA-2 (Secure Hash Algorithm 2) *<SHA-256>* of a given data.
