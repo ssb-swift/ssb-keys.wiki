@@ -1,6 +1,9 @@
 # Types
 
-  - [Encryption](./Encryption)
+  - [Encryption](./Encryption):​
+    Encryption types supported by SSBKeys. Currently, SSB supports Ed25519 only, so Swift SSB will keep it that way
+    unless there is interest in the community to support additional encryption types across the different
+    implementations of SSB.
   - [Keys](./Keys):​
     Keys is a struct that follows the SSB's keys object form, but using Swift native types instead of a serialized JSON
     for easy manipulation during development.
