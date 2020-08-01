@@ -7,7 +7,7 @@ for easy manipulation during development.
 public struct Keys
 ```
 
-``` JSON
+``` json
 {
   "curve":​ "ed25519",
   "private":​ "<base64_private_key>.ed25519",
