@@ -65,6 +65,12 @@ let privateKey:​ Curve25519.Signing.PrivateKey
 let publicKey:​ Curve25519.Signing.PublicKey
 ```
 
+### `id`
+
+``` swift
+let id:​ String
+```
+
 ## Methods
 
 ### `encode(to:​)`
