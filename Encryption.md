@@ -1,7 +1,5 @@
 # Encryption
 
-Encryption types supported by SSBKeys.
-
 ``` swift
 public enum Encryption
 ```

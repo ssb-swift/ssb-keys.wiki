@@ -1,8 +1,9 @@
 # Types
 
-  - [Encryption](./Encryption):​
-    Encryption types supported by SSBKeys.
-  - [Keys](./Keys)
+  - [Encryption](./Encryption)
+  - [Keys](./Keys):​
+    Keys is a struct that follows the SSB's keys object form, but using Swift native types instead of a serialized JSON
+    for easy manipulation during development.
 
 # Global Functions
 

@@ -1,7 +1,19 @@
 # Keys
 
+Keys is a struct that follows the SSB's keys object form, but using Swift native types instead of a serialized JSON
+for easy manipulation during development.
+
 ``` swift
 public struct Keys
+```
+
+``` JSON
+{
+  "curve":​ "ed25519",
+  "private":​ "<base64_private_key>.ed25519",
+  "public":​ "<base64_public_key>.ed25519",
+  "id":​ "@<base64_public_key>.ed25519"
+}
 ```
 
 ## Inheritance
@@ -47,22 +59,22 @@ Throws an error if reading from the decoder fails, or if the data read is corrup
 
 ## Properties
 
-### `encryption`
+### `curve`
 
 ``` swift
-let encryption:​ Encryption
+let curve:​ Encryption
 ```
 
-### `privateKey`
+### `` `private` ``
 
 ``` swift
-let privateKey:​ Curve25519.Signing.PrivateKey
+let `private`:​ Curve25519.Signing.PrivateKey
 ```
 
-### `publicKey`
+### `` `public` ``
 
 ``` swift
-let publicKey:​ Curve25519.Signing.PublicKey
+let `public`:​ Curve25519.Signing.PublicKey
 ```
 
 ### `id`
