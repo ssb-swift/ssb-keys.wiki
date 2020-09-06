@@ -8,8 +8,8 @@ public func hash(data:​ String, encoding:​ String.Encoding = .utf8) -> Strin
 
 ## Parameters
 
-  - data:​ - data:​ String representation of the data to encode.
-  - encoding:​ - encoding:​ String encoding property. Default value is `.utf8`.
+  - data:​ String representation of the data to encode.
+  - encoding:​ String encoding property. Default value is `.utf8`.
 
 ## Returns
 

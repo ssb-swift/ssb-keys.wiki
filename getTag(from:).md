@@ -8,7 +8,7 @@ public func getTag(from value:​ String) -> String
 
 ## Parameters
 
-  - value:​ - value:​ Value to get the tag from i.e., an SSB private/public key or id.
+  - value:​ Value to get the tag from i.e., an SSB private/public key or id.
 
 ## Returns
 

@@ -28,13 +28,13 @@ Initializes a new private key using Ed25519 over Curve25519 as encryption type w
 optional seed.
 
 ``` swift
-public init(encryption:​ Encryption = .ed25519, seed:​ Data? = nil)
+public init(encryption:​ Encryption = .ed25519, seed:​ Data? = nil) throws
 ```
 
 #### Parameters
 
-  - encryption:​ - encryption:​ Encryption type. Default value is `.ed25519`.
-  - seed:​ - seed:​ Optional 32-byte [Data](https:​//developer.apple.com/documentation/foundation/data) type buffer.
+  - encryption:​ Encryption type. Default value is `.ed25519`.
+  - seed:​ Optional 32-byte [Data](https:​//developer.apple.com/documentation/foundation/data) type buffer.
 
 #### Returns
 
@@ -51,7 +51,7 @@ public init(from decoder:​ Decoder) throws
 
 #### Parameters
 
-  - decoder:​ - decoder:​ The decoder to read data from.
+  - decoder:​ The decoder to read data from.
 
 #### Throws
 
@@ -98,7 +98,7 @@ public func encode(to encoder:​ Encoder) throws
 
 #### Parameters
 
-  - encoder:​ - encoder:​ The encoder to write data to.
+  - encoder:​ The encoder to write data to.
 
 #### Throws
 
@@ -110,7 +110,7 @@ Transform Keys to a JSON representation including an additional property named `
 prefixed by the symbol `@`.
 
 ``` swift
-public func toJSON() -> String
+public func toJSON() throws -> String
 ```
 
 #### Returns

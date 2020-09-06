@@ -9,7 +9,7 @@ public func loadOrCreate(secretPath:​ String?) throws -> Keys
 
 ## Parameters
 
-  - secretPath:​ - secretPath:​ Path to the *secret* file containing the user's SSB credentials `<Keys>`. If a path is not provided this defaults to `~/.ssb/secret`.
+  - secretPath:​ Path to the *secret* file containing the user's SSB credentials `<Keys>`. If a path is not provided this defaults to `~/.ssb/secret`.
 
 ## Throws
 
