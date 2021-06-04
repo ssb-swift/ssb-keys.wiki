@@ -4,15 +4,15 @@ Keys is a struct that follows the SSB's keys object form, but using Swift native
 for easy manipulation during development.
 
 ``` swift
-public struct Keys
+public struct Keys 
 ```
 
 ``` json
 {
-  "curve":​ "ed25519",
-  "private":​ "<base64_private_key>.ed25519",
-  "public":​ "<base64_public_key>.ed25519",
-  "id":​ "@<base64_public_key>.ed25519"
+  "curve": "ed25519",
+  "private": "<base64_private_key>.ed25519",
+  "public": "<base64_public_key>.ed25519",
+  "id": "@<base64_public_key>.ed25519"
 }
 ```
 
@@ -22,36 +22,36 @@ public struct Keys
 
 ## Initializers
 
-### `init(encryption:​seed:​)`
+### `init(encryption:seed:)`
 
 Initializes a new private key using Ed25519 over Curve25519 as encryption type with a random seed or using an
 optional seed.
 
 ``` swift
-public init(encryption:​ Encryption = .ed25519, seed:​ Data? = nil) throws
+public init(encryption: Encryption = .ed25519, seed: Data? = nil) throws 
 ```
 
 #### Parameters
 
-  - encryption:​ Encryption type. Default value is `.ed25519`.
-  - seed:​ Optional 32-byte [Data](https:​//developer.apple.com/documentation/foundation/data) type buffer.
+  - encryption: Encryption type. Default value is `.ed25519`.
+  - seed: Optional 32-byte [Data](https://developer.apple.com/documentation/foundation/data) type buffer.
 
 #### Returns
 
 A Keys type with EdDSA signature scheme using SHA-512 (SHA-2) over Curve25519 by default (no other type of encryption is supported yet), and accepts an optional seed that has to be a 32-byte Data type buffer.
 
-### `init(from:​)`
+### `init(from:)`
 
 Conforms to Codable *\<[Decodable](https:​//developer.apple.com/documentation/swift/decodable)\>* protocol creating
 a new Keys instance from an external representation like a JSON string.
 
 ``` swift
-public init(from decoder:​ Decoder) throws
+public init(from decoder: Decoder) throws 
 ```
 
 #### Parameters
 
-  - decoder:​ The decoder to read data from.
+  - decoder: The decoder to read data from.
 
 #### Throws
 
@@ -62,30 +62,30 @@ Throws an error if reading from the decoder fails, or if the data read is corrup
 ### `curve`
 
 ``` swift
-let curve:​ Encryption
+public let curve: Encryption
 ```
 
 ### `` `private` ``
 
 ``` swift
-let `private`:​ Curve25519.Signing.PrivateKey
+public let `private`: Curve25519.Signing.PrivateKey
 ```
 
 ### `` `public` ``
 
 ``` swift
-let `public`:​ Curve25519.Signing.PublicKey
+public let `public`: Curve25519.Signing.PublicKey
 ```
 
 ### `id`
 
 ``` swift
-let id:​ String
+public let id: String
 ```
 
 ## Methods
 
-### `encode(to:​)`
+### `encode(to:)`
 
 Conforms to Codable *\<[Encodable](https:​//developer.apple.com/documentation/swift/encodable)\>* protocol to
 transform the Keys values to strings appending the encryption type and adds a new value named `id` prefixed with
@@ -93,12 +93,12 @@ the `@` symbol. If the value fails to encode anything, encoder will encode an em
 place.
 
 ``` swift
-public func encode(to encoder:​ Encoder) throws
+public func encode(to encoder: Encoder) throws 
 ```
 
 #### Parameters
 
-  - encoder:​ The encoder to write data to.
+  - encoder: The encoder to write data to.
 
 #### Throws
 
@@ -110,7 +110,7 @@ Transform Keys to a JSON representation including an additional property named `
 prefixed by the symbol `@`.
 
 ``` swift
-public func toJSON() throws -> String
+public func toJSON() throws -> String 
 ```
 
 #### Returns

@@ -5,7 +5,7 @@ unless there is interest in the community to support additional encryption types
 implementations of SSB.
 
 ``` swift
-public enum Encryption
+public enum Encryption: String, Codable 
 ```
 
 ## Inheritance
